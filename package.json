@@ -10,7 +10,9 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.22.3"
+    "express": "^4.22.3",
+    "@libsql/client": "^0.15.0",
+    "mysql2": "^3.11.0"
   },
   "engines": {
     "node": "22.x"
